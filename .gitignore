@@ -230,3 +230,7 @@ data/
 *.pt
 *.pth
 *.ckpt
+
+# Kaggle output copies of the code, and the local run stopped for overheating
+runs/kaggle_v*/*.py
+runs/resnet18_scratch_s0*
